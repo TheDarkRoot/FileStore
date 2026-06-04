@@ -1,0 +1,24 @@
+if [ -x /data/data/com.termux/files/usr/libexec/termux/command-not-found ]; then
+	command_not_found_handle() {
+		/data/data/com.termux/files/usr/libexec/termux/command-not-found "$1"
+	}
+fi
+
+# Color
+B='\033[34;1m'  # Blue Light
+Y='\033[33;1m'  # Yellow Light
+G='\033[32;1m'  # Green Light
+W='\033[0;1m'   # White Light
+R='\033[31;1m'  # Red Light
+C='\033[36;1m'  # Cyan Light
+M='\033[35;1m'  # Magenta Light
+
+#Command
+Date=$(date "+%d.%m.%Y") #Date
+
+PS1="${C}
+┌─⊸[${R}root${Y}@${G}TheDarkRoot${C}]⟜⊸[${G}Com:${Y}\#${C}]
+├─⊸[${G}Time:${Y}\t PM${C}]⟜⊸[${G}Date:${Y}${Date}${C}]
+├─⊸[${G}Folder:${Y}\W${C}]⟜⊸[${G}Pwd:${Y}\w${C}]
+└─⊸[:~# ${G}"
+clear;toilet -t -f big ' DarkRoot' -F gay | lolcat;toilet -t -f term -F border --gay The quieter you become, the more you are able to hear. | lolcat
